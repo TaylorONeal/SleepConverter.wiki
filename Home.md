@@ -49,14 +49,16 @@ const blob = new Blob([csvContent], {
 });
 
 2. File Download Setup
-javascript// Correct file extension setup
+// Correct file extension setup
 downloadButton.download = filename + '.csv';  // lowercase extension
+
 3. Motion Value Processing
-javascript// Correct motion value handling
+// Correct motion value handling
 let motion = 0;
 if (motionIdx !== -1 && row[motionIdx]) {
     motion = Number(row[motionIdx]);  // Use raw value
 }
+
 Common Issues and Solutions
 1. File Rejection Issues
 
